@@ -7,6 +7,16 @@ description: All notable changes to this dotfiles repository.
 
 All notable changes to this dotfiles repository will be documented here.
 
+## 21-12-2026
+### 📝 Other Changes
+- Merge pull request #139 from SolidRhino/dependabot/npm_and_yarn/site/astro-7.5.2
+
+chore(deps): bump astro from 7.5.1 to 7.5.2 in /site
+
+### 🔧 Miscellaneous
+- Update changelog
+- **deps:** Bump astro from 7.5.1 to 7.5.2 in /site
+
 ## 14-12-2026
 ### 📝 Other Changes
 - Merge pull request #137 from SolidRhino/dependabot/npm_and_yarn/site/astro-7.5.1
