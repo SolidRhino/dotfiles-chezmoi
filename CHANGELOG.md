@@ -7,6 +7,28 @@ description: All notable changes to this dotfiles repository.
 
 All notable changes to this dotfiles repository will be documented here.
 
+## 28-12-2026
+### 📝 Other Changes
+- Merge pull request #140 from SolidRhino/dependabot/npm_and_yarn/site/multi-2f614ba2b0
+
+chore(deps): bump parse5, hast-util-from-html and hast-util-raw in /site
+- Merge pull request #141 from SolidRhino/dependabot/npm_and_yarn/site/postcss-selector-parser-6.1.6
+
+chore(deps): bump postcss-selector-parser from 6.1.5 to 6.1.6 in /site
+- Merge pull request #142 from SolidRhino/dependabot/npm_and_yarn/site/astrojs/starlight-0.43.4
+
+chore(deps): bump @astrojs/starlight from 0.43.3 to 0.43.4 in /site
+- Merge pull request #143 from SolidRhino/dependabot/npm_and_yarn/site/astro-7.5.3
+
+chore(deps): bump astro from 7.5.2 to 7.5.3 in /site
+
+### 🔧 Miscellaneous
+- Update changelog
+- **deps:** Bump parse5, hast-util-from-html and hast-util-raw in /site
+- **deps:** Bump postcss-selector-parser from 6.1.5 to 6.1.6 in /site
+- **deps:** Bump @astrojs/starlight from 0.43.3 to 0.43.4 in /site
+- **deps:** Bump astro from 7.5.2 to 7.5.3 in /site
+
 ## 21-12-2026
 ### 📝 Other Changes
 - Merge pull request #139 from SolidRhino/dependabot/npm_and_yarn/site/astro-7.5.2
